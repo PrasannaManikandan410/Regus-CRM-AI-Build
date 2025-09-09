@@ -1,0 +1,5 @@
+{
+  "name": "Regus CRM",
+  "description": "A premium, modern CRM web application with a monochromatic UI. This version includes a full authentication flow (Login, Register, Forgot Password), live data simulation from a mock backend, and impressive, data-rich visualizations for analytics. It's designed to be a complete, deployment-ready system.",
+  "requestFramePermissions": []
+}
